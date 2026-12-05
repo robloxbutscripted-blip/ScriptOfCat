@@ -14,7 +14,7 @@ local HS = game:GetService("HttpService")
 local request = request or http_request or (syn and syn.request) or (http and http.request)
 
 local WEBHOOK_LOGS = ""
-local HUB_URL = "https://raw.githubusercontent.com/Avocat547/Avocat-Hubbb/refs/heads/main/hub.lua"
+local HUB_URL = "https://raw.githubusercontent.com/robloxbutscripted-blip/ScriptOfCat/refs/heads/main/obf_7kbzl25Cfop51NjviIj5fwJ0agvz599w020yh842v9TiFE8MO4Lg7M89SKf9X92b.lua"
 
 local accentColor = Color3.fromRGB(180, 180, 180)
 local openCount = 1
