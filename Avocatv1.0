@@ -13,7 +13,7 @@ local HS = game:GetService("HttpService")
 
 local request = request or http_request or (syn and syn.request) or (http and http.request)
 
-local WEBHOOK_LOGS = "https://discord.com/api/webhooks/1564710714919358534/jMObhNOGb0iHxM8-zfFPgpPRHIzpsi7PflNMjjDUftQhH4oe97axV_terteZhYElhJhl"
+local WEBHOOK_LOGS = ""
 local HUB_URL = "https://raw.githubusercontent.com/Avocat547/Avocat-Hubbb/refs/heads/main/hub.lua"
 
 local accentColor = Color3.fromRGB(180, 180, 180)
