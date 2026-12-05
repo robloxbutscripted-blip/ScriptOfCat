@@ -13,7 +13,6 @@ local HS = game:GetService("HttpService")
 
 local request = request or http_request or (syn and syn.request) or (http and http.request)
 
-local WEBHOOK_LOGS = ""
 local HUB_URL = "https://raw.githubusercontent.com/robloxbutscripted-blip/ScriptOfCat/refs/heads/main/obf_7kbzl25Cfop51NjviIj5fwJ0agvz599w020yh842v9TiFE8MO4Lg7M89SKf9X92b.lua"
 
 local accentColor = Color3.fromRGB(180, 180, 180)
@@ -65,7 +64,7 @@ end
 
 -- ==================== KEY SYSTEM ====================
 local KEY = "Avocat v1.0"
-local GET_KEY_LINK = "https://cdn.discordapp.com/attachments/1564710613077336096/1564761518661181520/Avocat_v1.0_Key.txt?ex=6ae27139&is=6ae11fb9&hm=ba4d8775d7d2db3e7120f34081bee47984af39549e22fa9ce22e18eb5620ec6d&" -- optional: link where users get the key (a "Get Key" button appears when this is filled)
+local GET_KEY_LINK = "https://sharenotes.dev/avocatkey" -- optional: link where users get the key (a "Get Key" button appears when this is filled)
 local KEY_FILE = "AvocatHub_Key_" .. LP.UserId .. ".txt"
 
 local function savedKeyIsValid()
