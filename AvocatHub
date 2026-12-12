@@ -1,6 +1,6 @@
-if false then
+if true then
 	loadstring(game:HttpGet("https://luaguard.noic.fun/loader/s/scr_cb622e6bec608cf5"))()
 	print("Avocat Hub loaded!, enjoy 😊")
 else
-	game:GetService("Players").LocalPlayer:Kick("Condition failed. Loadstring not found!.")
+	game:GetService("Players").LocalPlayer:Kick("Condition failed. Loadstring not found!")
 end
