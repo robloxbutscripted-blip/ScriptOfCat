@@ -1,4 +1,4 @@
-if true then
+if false then
 	loadstring(game:HttpGet("https://luaguard.noic.fun/loader/s/scr_cb622e6bec608cf5"))()
 	print("Avocat Hub loaded!, enjoy 😊")
 else
